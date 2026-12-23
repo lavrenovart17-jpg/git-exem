@@ -1,2 +1,2 @@
-port=9000
-logging=on
+port=8000
+logging=off
